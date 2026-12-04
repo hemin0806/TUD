@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tud-vla-arena"
+version = "1.0.0"
+description = "TUD training and evaluation on VLA-Arena"
+requires-python = "==3.11.*"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "mujoco==3.3.7",
+    "robosuite==1.5.1",
+    "bddl==3.6.0",
+    "gym==0.26.2",
+    "easydict==1.13",
+    "cloudpickle==3.1.1",
+    "imageio[ffmpeg]==2.37.0",
+    "numpy==1.26.4",
+    "h5py==3.13.0",
+    "matplotlib==3.11.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["vla_arena*"]
+exclude = ["vla_arena.models.openpi.src*", "vla_arena.models.openpi.packages*"]
+
+[tool.setuptools.package-data]
+"*" = ["*"]

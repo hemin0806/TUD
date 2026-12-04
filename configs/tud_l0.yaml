@@ -1,0 +1,12 @@
+# TUD training on VLA-Arena L0. Keys other than `name`
+# override fields of the TrainConfig named here (openpi/training/config.py).
+name: "pi0_dual_qformer_from_base_l0"
+exp_name: "tud_l0"
+batch_size: 32
+num_train_steps: 30000
+save_interval: 5000
+log_interval: 100
+assets_base_dir: "assets"
+checkpoint_base_dir: "checkpoints"
+wandb_enabled: true
+project_name: "tud"
